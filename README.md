@@ -24,10 +24,5 @@ An Android app fetches news from the network built with Jetpack Compose and the 
 * Splash Screen 12: Create an engaging and visually appealing launch experience using the Splash Screen API.
 
 
-## Installation
-
-1. Clone the repository: git clone `https://github.com/MahmoudElshahatt/Sh-musify.git`
-2. Open the project in Android Studio.
-3. Build and run the app on your Android device or emulator.
 
 
